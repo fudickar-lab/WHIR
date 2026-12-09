@@ -25,3 +25,27 @@ keywords:
   - inertial measurement unit
   - human activity recognition
   - geriatric assessment
+preferred-citation:
+  type: article
+  title: "Leveraging Fast Healthcare Interoperability Resources (FHIR) for the Exchange of Wearable Inertial Sensor Data: Design and Development Study"
+  authors:
+    - given-names: Gabriela
+      family-names: Ciortuz
+      orcid: "https://orcid.org/0000-0001-9443-7825"
+    - given-names: Joshua
+      family-names: Wiedekopf
+      orcid: "https://orcid.org/0000-0002-9902-6459"
+    - given-names: Hannes
+      family-names: Ulrich
+    - given-names: Hawzhin
+      family-names: Hozhabr Pour
+    - given-names: Sebastian
+      family-names: Fudickar
+  year: 2026
+  journal: "arXiv preprint"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.30956"
+      description: arXiv identifier
+  doi: 10.48550/arXiv.2611.30956
+  url: "https://arxiv.org/abs/2611.30956"

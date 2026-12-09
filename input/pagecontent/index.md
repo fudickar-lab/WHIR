@@ -37,7 +37,7 @@ This information model was then mapped to FHIR R5 resources:
 ### Profiles
 
 <figure>
-  <img src="overview.svg" alt="Profiles of this guide and the references between them" style="width:100%;max-width:1110px"/>
+  <img src="overview.png" alt="Profiles of this guide and the references between them" style="width:100%;max-width:1110px"/>
   <figcaption>The profiles of this guide and how they reference each other. The core profiles are used in both use cases; the highlighted area contains the profiles for the geriatric assessment.</figcaption>
 </figure>
 
@@ -113,7 +113,7 @@ The focus lies on the metadata of the different IMU sensors and their placement,
 
 <figure>
   <img src="use-case-1-instances.png" alt="Instance diagram for use case 1" style="width:100%;max-width:1110px"/>
-  <figcaption>Instance diagram for use case 1: the two raw-data observations with their CSV files, sensor placements and device metrics, the devices and device definitions behind them, and the activity labels set by the annotation software. The four label observations are shown as one box; the Patient is left out.</figcaption>
+  <figcaption>Instance diagram for use case 1: the two raw-data observations with their CSV files, sensor placements and device metrics, the devices and device definitions behind them, the activity labels and TUG test result from the annotation software, the recording-session encounter, the assessor and the device user (Patient). The four label and result observations are shown as one box.</figcaption>
 </figure>
 
 #### Use case 2: Automated geriatric assessment at home
@@ -127,16 +127,14 @@ Automated geriatric assessments are performed in the home setting. The subject w
 
 <figure>
   <img src="use-case-2-instances.png" alt="Instance diagram for use case 2" style="width:100%;max-width:1110px"/>
-  <figcaption>Instance diagram for use case 2: raw-data observations (devices, placements and CSV files as in use case 1), TUG and 30-second chair stand results from the analysis software, Geriatric Assessment Report, Condition, home-health encounters and the Geriatric Exercise Care Plan with its prescription. The Patient is left out.</figcaption>
+  <figcaption>Instance diagram for use case 2: raw-data observations (devices, placements and CSV files as in use case 1), TUG and 30-second chair stand results and the activity level from the analysis software, Geriatric Assessment Report, Condition, home-health encounters and the Geriatric Exercise Care Plan with its prescription, and the device user (Patient).</figcaption>
 </figure>
 
 ### Citing this guide
 
 If you use WHIR in your work, please cite the accompanying paper:
 
-> Ciortuz G, Wiedekopf J, Ulrich H, Hozhabr Pour H, Fudickar S. Leveraging Fast Healthcare Interoperability Resources (FHIR) for the Exchange of Wearable Inertial Sensor Data: Design and Development Study. 2026.
-
-A DOI will be added here after submission and publication of the preprint.
+> Ciortuz G, Wiedekopf J, Ulrich H, Hozhabr Pour H, Fudickar S. Leveraging Fast Healthcare Interoperability Resources (FHIR) for the Exchange of Wearable Inertial Sensor Data: Design and Development Study. arXiv preprint arXiv:2611.30956. 2026. doi:[10.48550/arXiv.2611.30956](https://doi.org/10.48550/arXiv.2611.30956)
 
 To cite the implementation guide itself:
 
